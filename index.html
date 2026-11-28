@@ -495,6 +495,12 @@ main section.on > h2{animation:rise .5s both}
 .vlist li span,.vlist li b{position:relative}
 .vlist li b{font-family:var(--font-display);font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
 
+.cnt{display:inline-block;margin-left:8px;font-family:var(--font-display);font-weight:500;font-size:13px;background:var(--char);color:#fff;padding:1px 9px;white-space:nowrap;vertical-align:middle}
+.cnt b{color:var(--sun);font-weight:700}
+.ftstats{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:14px;font-family:var(--font-display);font-size:14px}
+.ftstats span,.ftstats a{background:#333;color:#eee;padding:5px 12px}
+.ftstats b{color:var(--sun);font-weight:700;font-variant-numeric:tabular-nums}
+.ftstats a{background:var(--sun);color:#111;text-decoration:none;font-weight:700}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -617,7 +623,7 @@ main section.on > h2{animation:rise .5s both}
         <div class="tags"><span class="tag kind">เว็บแอป</span><span class="tag">ดนตรีไทย</span></div>
         <h3>อังกะลุงมือถือ</h3>
         <p>เครื่องดนตรีจำลองบนโทรศัพท์ ให้นักเรียนฝึกบรรเลงอังกะลุงได้ทุกเวลา เมื่อเครื่องดนตรีจริงและเวลาเรียนมีไม่พอสำหรับทุกคน</p>
-        <p class="go"><a href="https://boonyapichattigan-cmd.github.io/angklung/" target="_blank" rel="noopener">เปิดใช้งานแอป</a> &nbsp; <a class="plain" href="#guide">อ่านคู่มือ</a></p>
+        <p class="go"><a data-track="link-app" data-count href="https://boonyapichattigan-cmd.github.io/angklung/" target="_blank" rel="noopener">เปิดใช้งานแอป</a> &nbsp; <a class="plain" href="#guide">อ่านคู่มือ</a></p>
       </article>
       <article class="card">
         <div class="tags"><span class="tag kind">Best Practice</span><span class="tag">ขับร้องเพลงไทย</span></div>
@@ -731,18 +737,18 @@ main section.on > h2{animation:rise .5s both}
       <li>
         <span class="t">ปริญญานิพนธ์: แนวทางส่งเสริมการจัดการศึกษาด้านดนตรีสำหรับโรงเรียนมัธยมศึกษา สังกัดสำนักงานเขตพื้นที่การศึกษามัธยมศึกษาสมุทรปราการ</span>
         <span class="m">Guidelines for promoting music education for secondary school under the Office of Samut Prakan Secondary Education Service Area</span>
-        <span class="m">การศึกษามหาบัณฑิต สาขาวิชาการบริหารการศึกษา มหาวิทยาลัยศรีนครินทรวิโรฒ พ.ศ. 2567 · อาจารย์ที่ปรึกษา ธีระภาพ เพชรมาลัยกุล · <a data-track="link-thesis" href="https://hdl.handle.net/20.500.14740/52621" target="_blank" rel="noopener">อ่านฉบับเต็ม</a></span>
+        <span class="m">การศึกษามหาบัณฑิต สาขาวิชาการบริหารการศึกษา มหาวิทยาลัยศรีนครินทรวิโรฒ พ.ศ. 2567 · อาจารย์ที่ปรึกษา ธีระภาพ เพชรมาลัยกุล · <a data-track="link-thesis" data-count href="https://hdl.handle.net/20.500.14740/52621" target="_blank" rel="noopener">อ่านฉบับเต็ม</a></span>
       </li>
       <li>
         <span class="t">บทความวิจัยจากปริญญานิพนธ์: แนวทางส่งเสริมการจัดการศึกษาด้านดนตรีสำหรับโรงเรียนมัธยมศึกษาสังกัดสำนักงานเขตพื้นที่การศึกษามัธยมศึกษาสมุทรปราการ</span>
-        <span class="m">เจษฎา บุญญาภิชาติกาล และ ธีระภาพ เพชรมาลัยกุล · วารสารสหวิทยาการวิจัยและวิชาการ (Interdisciplinary Academic and Research Journal) ปีที่ 4 ฉบับที่ 6 (พฤศจิกายน–ธันวาคม 2567) หน้า 505–522 · <a data-track="link-article-iarj" href="https://so03.tci-thaijo.org/index.php/IARJ/article/view/279283" target="_blank" rel="noopener">อ่านบทความ</a></span>
+        <span class="m">เจษฎา บุญญาภิชาติกาล และ ธีระภาพ เพชรมาลัยกุล · วารสารสหวิทยาการวิจัยและวิชาการ (Interdisciplinary Academic and Research Journal) ปีที่ 4 ฉบับที่ 6 (พฤศจิกายน–ธันวาคม 2567) หน้า 505–522 · <a data-track="link-article-iarj" data-count href="https://so03.tci-thaijo.org/index.php/IARJ/article/view/279283" target="_blank" rel="noopener">อ่านบทความ</a></span>
       </li>
     </ul>
     <h3 class="yr">บทความวิจัยตีพิมพ์</h3>
     <ul class="list">
       <li>
         <span class="t">การศึกษาผลสัมฤทธิ์การขับร้องเพลงไทยด้านจังหวะ ทำนอง และเนื้อร้อง ของนักเรียนชั้นมัธยมศึกษาปีที่ 2 โดยใช้รูปแบบการสอนตามแนวคิดการสอนดนตรีของมอนเตสซอรี</span>
-        <span class="m">วารสารคุรุสภาวิทยาจารย์ ปีที่ 7 ฉบับที่ 2 (พฤษภาคม–สิงหาคม) หน้า 55–68 · <a data-track="link-article-khurusapha" href="https://ph02.tci-thaijo.org/index.php/withayajarnjournal/article/view/260229" target="_blank" rel="noopener">อ่านบทความ</a></span>
+        <span class="m">วารสารคุรุสภาวิทยาจารย์ ปีที่ 7 ฉบับที่ 2 (พฤษภาคม–สิงหาคม) หน้า 55–68 · <a data-track="link-article-khurusapha" data-count href="https://ph02.tci-thaijo.org/index.php/withayajarnjournal/article/view/260229" target="_blank" rel="noopener">อ่านบทความ</a></span>
       </li>
       <li>
         <span class="t">บทความวิชาการเรื่องวงมโหรีโคราช</span>
@@ -914,12 +920,16 @@ main section.on > h2{animation:rise .5s both}
         <li><b id="stTotal">0</b><span>ยอดเข้าชมรวมทุกหน้า</span></li>
         <li><b id="stHome">0</b><span>เข้าชมหน้าหลัก</span></li>
         <li><b id="stApp">0</b><span>เข้าชมหน้าอังกะลุงมือถือ</span></li>
-        <li><b id="stLinks">0</b><span>กดลิงก์ผลงานและแอป</span></li>
+        <li><b id="stLinks">0</b><span>เปิดอ่านผลงานและแอป</span></li>
+        <li><b id="stDl">0</b><span>ดาวน์โหลดเอกสาร</span></li>
       </ul>
       <h3 class="yr">ยอดเข้าชมแต่ละหน้า</h3>
       <ul class="vlist" id="stPages"></ul>
-      <h3 class="yr">ยอดกดลิงก์</h3>
+      <h3 class="yr">ยอดเปิดอ่านงานวิจัยและผลงาน</h3>
       <ul class="vlist" id="stClicks"></ul>
+      <h3 class="yr">ยอดดาวน์โหลด</h3>
+      <ul class="vlist" id="stDls"></ul>
+      <p class="intro" id="stDlNone">ยังไม่มีเอกสารให้ดาวน์โหลดในเว็บ เมื่อเพิ่มไฟล์แล้วยอดจะแสดงที่นี่และข้างปุ่มดาวน์โหลดแต่ละไฟล์</p>
       <p class="intro" id="stNote"></p>
     </div>
   </section>
@@ -928,7 +938,14 @@ main section.on > h2{animation:rise .5s both}
 
 <footer>
   <div class="wrap">
-    <p>จัดทำโดย นายเจษฎา บุญญาภิชาติกาล · ปรับปรุงล่าสุด พฤศจิกายน 2569 <span id="ftViews" hidden></span></p>
+    <p>จัดทำโดย นายเจษฎา บุญญาภิชาติกาล · ปรับปรุงล่าสุด พฤศจิกายน 2569 </p>
+    <div class="ftstats" aria-label="สถิติการเข้าชม">
+      <span>เข้าชมทั้งหมด <b id="fsTotal">–</b></span>
+      <span>หน้านี้ <b id="fsPage">–</b></span>
+      <span>เปิดอ่านผลงานวิชาการ <b id="fsRead">–</b></span>
+      <span>ดาวน์โหลด <b id="fsDl">–</b></span>
+      <a href="#stats">ดูสถิติทั้งหมด</a>
+    </div>
   </div>
 </footer>
 
@@ -976,7 +993,7 @@ main section.on > h2{animation:rise .5s both}
 </script>
 <script>
 (function(){
-  var U=window.COUNTER_URL||'';
+  var U=window.COUNTER_URL||'',D=null;
   var PAGES={home:'หน้าหลัก',about:'ประวัติและหน้าที่',guide:'อังกะลุงมือถือ',innovation:'นวัตกรรมและรูปแบบการเรียนรู้',research:'งานวิจัยและบทความวิชาการ',teaching:'สื่อและเอกสารการสอน',awards:'รางวัลและเกียรติบัตร',gallery:'ภาพกิจกรรม',contact:'ติดต่อ',stats:'สถิติการเข้าชม'};
   var LINKS={'link-app':'เปิดใช้งานแอปอังกะลุงมือถือ','link-thesis':'อ่านปริญญานิพนธ์ฉบับเต็ม','link-article-iarj':'อ่านบทความวารสารสหวิทยาการวิจัยและวิชาการ','link-article-khurusapha':'อ่านบทความวารสารคุรุสภาวิทยาจารย์'};
   function $(i){return document.getElementById(i);}
@@ -992,14 +1009,27 @@ main section.on > h2{animation:rise .5s both}
     });
   }
   function render(d){
-    var total=0,clicks=0,maxP=0,maxL=0;
+    var total=0,clicks=0,dls=0,maxP=0,maxL=0,maxD=0,DL={};
+    D=d;
+    [].forEach.call(document.querySelectorAll('a[data-track]'),function(a){
+      var k=a.getAttribute('data-track'),t=a.getAttribute('data-label');
+      if(k.indexOf('dl-')===0) DL[k]=t||DL[k]||k; else if(!LINKS[k]) LINKS[k]=t||k;
+    });
+    Object.keys(DL).forEach(function(k){dls+=num(d[k]);maxD=Math.max(maxD,num(d[k]));});
     Object.keys(PAGES).forEach(function(k){total+=num(d[k]);maxP=Math.max(maxP,num(d[k]));});
     Object.keys(LINKS).forEach(function(k){clicks+=num(d[k]);maxL=Math.max(maxL,num(d[k]));});
     $('statOff').hidden=true; $('statOn').hidden=false;
     $('stTotal').textContent=fmt(total); $('stHome').textContent=fmt(d.home); $('stApp').textContent=fmt(d.guide); $('stLinks').textContent=fmt(clicks);
-    list($('stPages'),PAGES,d,maxP); list($('stClicks'),LINKS,d,maxL);
+    list($('stPages'),PAGES,d,maxP); list($('stClicks'),LINKS,d,maxL); list($('stDls'),DL,d,maxD);
+    $('stDl').textContent=fmt(dls); $('stDlNone').hidden=Object.keys(DL).length>0;
+    $('fsTotal').textContent=fmt(total); $('fsPage').textContent=fmt(d[cur()]); $('fsDl').textContent=fmt(dls);
+    $('fsRead').textContent=fmt(num(d['link-thesis'])+num(d['link-article-iarj'])+num(d['link-article-khurusapha']));
+    [].forEach.call(document.querySelectorAll('a[data-track][data-count]'),function(a){
+      var k=a.getAttribute('data-track'),c=a.nextElementSibling;
+      if(!c||!c.classList.contains('cnt')){c=document.createElement('span');c.className='cnt';a.parentNode.insertBefore(c,a.nextSibling);}
+      c.textContent=(k.indexOf('dl-')===0?'ดาวน์โหลด ':'เปิดอ่าน '); var b=document.createElement('b'); b.textContent=fmt(d[k]); c.appendChild(b); c.appendChild(document.createTextNode(' ครั้ง'));
+    });
     $('stNote').textContent='ข้อมูล ณ '+new Date().toLocaleString('th-TH',{dateStyle:'long',timeStyle:'short'});
-    var f=$('ftViews'); f.hidden=false; f.textContent='· เข้าชมแล้ว '+fmt(total)+' ครั้ง';
     [].forEach.call(document.querySelectorAll('main section'),function(s){
       if(!PAGES[s.id]) return;
       var c=s.querySelector('.views'); if(!c){c=document.createElement('p');c.className='views';var h2=s.querySelector('h2');h2.parentNode.insertBefore(c,h2.nextSibling);}
@@ -1017,6 +1047,7 @@ main section.on > h2{animation:rise .5s both}
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest?e.target.closest('a[data-track]'):null;
     if(!a||!U) return;
+    var k=a.getAttribute('data-track'); if(D){ D[k]=num(D[k])+1; render(D); }
     try{ fetch(U+'?action=hit&page='+encodeURIComponent(a.getAttribute('data-track')),{method:'GET',keepalive:true,mode:'no-cors'}); }catch(err){}
   });
 })();
