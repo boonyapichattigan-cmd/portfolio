@@ -497,10 +497,19 @@ main section.on > h2{animation:rise .5s both}
 
 .cnt{display:inline-block;margin-left:8px;font-family:var(--font-display);font-weight:500;font-size:13px;background:var(--char);color:#fff;padding:1px 9px;white-space:nowrap;vertical-align:middle}
 .cnt b{color:var(--sun);font-weight:700}
-.ftstats{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:14px;font-family:var(--font-display);font-size:14px}
-.ftstats span,.ftstats a{background:#333;color:#eee;padding:5px 12px}
-.ftstats b{color:var(--sun);font-weight:700;font-variant-numeric:tabular-nums}
-.ftstats a{background:var(--sun);color:#111;text-decoration:none;font-weight:700}
+.ftstats{margin-top:22px;border-top:1px solid #444;padding-top:18px;font-family:var(--font-display)}
+.ftstats h2{font-size:17px;margin:0 0 12px;color:#fff;font-weight:700}
+.fsbig{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:720px){.fsbig{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fsbig li{background:#333;padding:12px 14px}
+.fsbig b{display:block;font-size:30px;line-height:1.1;font-weight:800;color:var(--sun);font-variant-numeric:tabular-nums}
+.fsbig span{font-size:13px;color:#ddd}
+.fspages{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.fspages li{background:#2c2c2c;color:#ddd;padding:4px 10px}
+.fspages b{color:var(--sun);font-weight:700;margin-left:4px}
+.itemstat{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;font-family:var(--font-display);font-size:13px;font-weight:500}
+.itemstat span{background:var(--char);color:#fff;padding:2px 10px;white-space:nowrap}
+.itemstat b{color:var(--sun);font-weight:700}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -618,26 +627,26 @@ main section.on > h2{animation:rise .5s both}
     <h2>นวัตกรรมและรูปแบบการเรียนรู้</h2>
     <p class="intro">ผลงานที่พัฒนาขึ้นเพื่อแก้ปัญหาในห้องเรียนและงานของโรงเรียน</p>
     <div class="grid">
-      <article class="card has-img">
+      <article class="card has-img" data-item="app" data-view="link-app">
         <img src="img/app.jpg" width="1200" height="900" loading="lazy" alt="นักเรียนทั้งห้องชูโทรศัพท์ที่เปิดแอปอังกะลุงมือถือ">
         <div class="tags"><span class="tag kind">เว็บแอป</span><span class="tag">ดนตรีไทย</span></div>
         <h3>อังกะลุงมือถือ</h3>
         <p>เครื่องดนตรีจำลองบนโทรศัพท์ ให้นักเรียนฝึกบรรเลงอังกะลุงได้ทุกเวลา เมื่อเครื่องดนตรีจริงและเวลาเรียนมีไม่พอสำหรับทุกคน</p>
-        <p class="go"><a data-track="link-app" data-count href="https://boonyapichattigan-cmd.github.io/angklung/" target="_blank" rel="noopener">เปิดใช้งานแอป</a> &nbsp; <a class="plain" href="#guide">อ่านคู่มือ</a></p>
+        <p class="go"><a data-track="link-app" href="https://boonyapichattigan-cmd.github.io/angklung/" target="_blank" rel="noopener">เปิดใช้งานแอป</a> &nbsp; <a class="plain" href="#guide">อ่านคู่มือ</a></p>
       </article>
-      <article class="card">
+      <article class="card" data-item="bestpractice">
         <div class="tags"><span class="tag kind">Best Practice</span><span class="tag">ขับร้องเพลงไทย</span></div>
         <h3>การพัฒนารูปแบบการเรียนรู้ทักษะปฏิบัติการขับร้องเพลงไทย</h3>
         <p>ใช้กระบวนการเรียนรู้ดนตรีแบบมอนเตสซอรีร่วมกับการเรียนรู้แบบร่วมมือ สำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 3</p>
         <p class="go"><span class="todo inline">รอเติม: ลิงก์รายงานฉบับเต็ม</span></p>
       </article>
-      <article class="card">
+      <article class="card" data-item="bodinsp">
         <div class="tags"><span class="tag kind">รูปแบบการบริหาร</span></div>
         <h3>BODINSP Model</h3>
         <p>รูปแบบการบริหารจัดการเพื่อลดภาระการเขียนรายงานภายในสถานศึกษา 7 องค์ประกอบ: Brainstorming, Organization, Development, Implementation, Networking, Supervision, Presentation</p>
         <p class="go"><span class="todo inline">รอเติม: ลิงก์เอกสาร</span></p>
       </article>
-      <article class="card">
+      <article class="card" data-item="pdepe">
         <div class="tags"><span class="tag kind">รูปแบบการบริหาร</span><span class="tag">โรงเรียนคุณธรรม</span></div>
         <h3>PDEPE Model</h3>
         <p>รูปแบบการบริหาร 5 องค์ประกอบ เพื่อลดพฤติกรรมไม่พึงประสงค์ของนักเรียนชั้น ม.1–6</p>
@@ -734,34 +743,34 @@ main section.on > h2{animation:rise .5s both}
     <h2>งานวิจัยและบทความวิชาการ</h2>
     <h3 class="yr">งานวิจัยระดับปริญญาโท</h3>
     <ul class="list">
-      <li>
+      <li data-item="thesis" data-view="link-thesis">
         <span class="t">ปริญญานิพนธ์: แนวทางส่งเสริมการจัดการศึกษาด้านดนตรีสำหรับโรงเรียนมัธยมศึกษา สังกัดสำนักงานเขตพื้นที่การศึกษามัธยมศึกษาสมุทรปราการ</span>
         <span class="m">Guidelines for promoting music education for secondary school under the Office of Samut Prakan Secondary Education Service Area</span>
-        <span class="m">การศึกษามหาบัณฑิต สาขาวิชาการบริหารการศึกษา มหาวิทยาลัยศรีนครินทรวิโรฒ พ.ศ. 2567 · อาจารย์ที่ปรึกษา ธีระภาพ เพชรมาลัยกุล · <a data-track="link-thesis" data-count href="https://hdl.handle.net/20.500.14740/52621" target="_blank" rel="noopener">อ่านฉบับเต็ม</a></span>
+        <span class="m">การศึกษามหาบัณฑิต สาขาวิชาการบริหารการศึกษา มหาวิทยาลัยศรีนครินทรวิโรฒ พ.ศ. 2567 · อาจารย์ที่ปรึกษา ธีระภาพ เพชรมาลัยกุล · <a data-track="link-thesis" href="https://hdl.handle.net/20.500.14740/52621" target="_blank" rel="noopener">อ่านฉบับเต็ม</a></span>
       </li>
-      <li>
+      <li data-item="article-iarj" data-view="link-article-iarj">
         <span class="t">บทความวิจัยจากปริญญานิพนธ์: แนวทางส่งเสริมการจัดการศึกษาด้านดนตรีสำหรับโรงเรียนมัธยมศึกษาสังกัดสำนักงานเขตพื้นที่การศึกษามัธยมศึกษาสมุทรปราการ</span>
-        <span class="m">เจษฎา บุญญาภิชาติกาล และ ธีระภาพ เพชรมาลัยกุล · วารสารสหวิทยาการวิจัยและวิชาการ (Interdisciplinary Academic and Research Journal) ปีที่ 4 ฉบับที่ 6 (พฤศจิกายน–ธันวาคม 2567) หน้า 505–522 · <a data-track="link-article-iarj" data-count href="https://so03.tci-thaijo.org/index.php/IARJ/article/view/279283" target="_blank" rel="noopener">อ่านบทความ</a></span>
+        <span class="m">เจษฎา บุญญาภิชาติกาล และ ธีระภาพ เพชรมาลัยกุล · วารสารสหวิทยาการวิจัยและวิชาการ (Interdisciplinary Academic and Research Journal) ปีที่ 4 ฉบับที่ 6 (พฤศจิกายน–ธันวาคม 2567) หน้า 505–522 · <a data-track="link-article-iarj" href="https://so03.tci-thaijo.org/index.php/IARJ/article/view/279283" target="_blank" rel="noopener">อ่านบทความ</a></span>
       </li>
     </ul>
     <h3 class="yr">บทความวิจัยตีพิมพ์</h3>
     <ul class="list">
-      <li>
+      <li data-item="article-khurusapha" data-view="link-article-khurusapha">
         <span class="t">การศึกษาผลสัมฤทธิ์การขับร้องเพลงไทยด้านจังหวะ ทำนอง และเนื้อร้อง ของนักเรียนชั้นมัธยมศึกษาปีที่ 2 โดยใช้รูปแบบการสอนตามแนวคิดการสอนดนตรีของมอนเตสซอรี</span>
-        <span class="m">วารสารคุรุสภาวิทยาจารย์ ปีที่ 7 ฉบับที่ 2 (พฤษภาคม–สิงหาคม) หน้า 55–68 · <a data-track="link-article-khurusapha" data-count href="https://ph02.tci-thaijo.org/index.php/withayajarnjournal/article/view/260229" target="_blank" rel="noopener">อ่านบทความ</a></span>
+        <span class="m">วารสารคุรุสภาวิทยาจารย์ ปีที่ 7 ฉบับที่ 2 (พฤษภาคม–สิงหาคม) หน้า 55–68 · <a data-track="link-article-khurusapha" href="https://ph02.tci-thaijo.org/index.php/withayajarnjournal/article/view/260229" target="_blank" rel="noopener">อ่านบทความ</a></span>
       </li>
-      <li>
+      <li data-item="mahori">
         <span class="t">บทความวิชาการเรื่องวงมโหรีโคราช</span>
         <span class="m"><span class="todo inline">รอเติม: ชื่อบทความ ผู้เขียนร่วม วารสาร สถานะการตีพิมพ์</span></span>
       </li>
-      <li>
+      <li data-item="angklung-report">
         <span class="t">รายงานวิจัยการพัฒนาแอปอังกะลุงมือถือ</span>
         <span class="m"><span class="todo inline">รอเติม: สถานะและลิงก์รายงาน</span></span>
       </li>
     </ul>
     <h3 class="yr">ผลงานนำเสนอวิจัย</h3>
     <div class="grid">
-      <div class="todo"><b>การนำเสนอผลงานวิจัย</b>ชื่อผลงาน · ชื่อการประชุมวิชาการ · หน่วยงานผู้จัด · วันที่ · รูปแบบการนำเสนอ</div>
+      <div class="todo" data-item="presentation"><b>การนำเสนอผลงานวิจัย</b>ชื่อผลงาน · ชื่อการประชุมวิชาการ · หน่วยงานผู้จัด · วันที่ · รูปแบบการนำเสนอ</div>
     </div>
   </section>
 
@@ -769,9 +778,9 @@ main section.on > h2{animation:rise .5s both}
     <h2>สื่อและเอกสารการสอน</h2>
     <p class="intro">เอกสารประกอบรายวิชาศิลปะ ชั้นมัธยมศึกษาปีที่ 3 สำหรับนักเรียนและครูที่สนใจนำไปใช้</p>
     <div class="grid">
-      <div class="todo"><b>ศ23101 ภาคเรียนที่ 1</b>แผนการจัดการเรียนรู้ ใบงาน สไลด์</div>
-      <div class="todo"><b>ศ23102 ศิลปะ 6 ภาคเรียนที่ 2</b>ประมวลรายวิชา หนังสือเรียน แผนการจัดการเรียนรู้ สไลด์</div>
-      <div class="todo"><b>คลิปและสื่อออนไลน์</b>ลิงก์วิดีโอการสอนหรือการแสดงของนักเรียน</div>
+      <div class="todo" data-item="art5"><b>ศ23101 ภาคเรียนที่ 1</b>แผนการจัดการเรียนรู้ ใบงาน สไลด์</div>
+      <div class="todo" data-item="art6"><b>ศ23102 ศิลปะ 6 ภาคเรียนที่ 2</b>ประมวลรายวิชา หนังสือเรียน แผนการจัดการเรียนรู้ สไลด์</div>
+      <div class="todo" data-item="media"><b>คลิปและสื่อออนไลน์</b>ลิงก์วิดีโอการสอนหรือการแสดงของนักเรียน</div>
     </div>
   </section>
 
@@ -940,11 +949,14 @@ main section.on > h2{animation:rise .5s both}
   <div class="wrap">
     <p>จัดทำโดย นายเจษฎา บุญญาภิชาติกาล · ปรับปรุงล่าสุด พฤศจิกายน 2569 </p>
     <div class="ftstats" aria-label="สถิติการเข้าชม">
-      <span>เข้าชมทั้งหมด <b id="fsTotal">–</b></span>
-      <span>หน้านี้ <b id="fsPage">–</b></span>
-      <span>เปิดอ่านผลงานวิชาการ <b id="fsRead">–</b></span>
-      <span>ดาวน์โหลด <b id="fsDl">–</b></span>
-      <a href="#stats">ดูสถิติทั้งหมด</a>
+      <h2>สถิติการเข้าชม</h2>
+      <ul class="fsbig">
+        <li><b id="fsTotal">–</b><span>เข้าชมทั้งหมด</span></li>
+        <li><b id="fsRead">–</b><span>กดดูผลงาน</span></li>
+        <li><b id="fsDl">–</b><span>ดาวน์โหลด</span></li>
+        <li><b id="fsPage">–</b><span>เข้าชมหน้านี้</span></li>
+      </ul>
+      <ul class="fspages" id="fsPages"></ul>
     </div>
   </div>
 </footer>
@@ -1023,12 +1035,20 @@ main section.on > h2{animation:rise .5s both}
     list($('stPages'),PAGES,d,maxP); list($('stClicks'),LINKS,d,maxL); list($('stDls'),DL,d,maxD);
     $('stDl').textContent=fmt(dls); $('stDlNone').hidden=Object.keys(DL).length>0;
     $('fsTotal').textContent=fmt(total); $('fsPage').textContent=fmt(d[cur()]); $('fsDl').textContent=fmt(dls);
-    $('fsRead').textContent=fmt(num(d['link-thesis'])+num(d['link-article-iarj'])+num(d['link-article-khurusapha']));
-    [].forEach.call(document.querySelectorAll('a[data-track][data-count]'),function(a){
-      var k=a.getAttribute('data-track'),c=a.nextElementSibling;
-      if(!c||!c.classList.contains('cnt')){c=document.createElement('span');c.className='cnt';a.parentNode.insertBefore(c,a.nextSibling);}
-      c.textContent=(k.indexOf('dl-')===0?'ดาวน์โหลด ':'เปิดอ่าน '); var b=document.createElement('b'); b.textContent=fmt(d[k]); c.appendChild(b); c.appendChild(document.createTextNode(' ครั้ง'));
+    var views=0;
+    [].forEach.call(document.querySelectorAll('[data-item]'),function(el){
+      var id=el.getAttribute('data-item'),vk=el.getAttribute('data-view')||'link-'+id,dk='dl-'+id;
+      var hasV=!!el.querySelector('a[data-track="'+vk+'"]'),hasD=!!el.querySelector('a[data-track="'+dk+'"]');
+      if(hasV) views+=num(d[vk]);
+      var p=el.querySelector('.itemstat'); if(!p){p=document.createElement('p');p.className='itemstat';el.appendChild(p);}
+      p.textContent='';
+      [['กดดู ',hasV,vk],['ดาวน์โหลด ',hasD,dk]].forEach(function(r){
+        var s=document.createElement('span'),bb=document.createElement('b'); s.textContent=r[0]; bb.textContent=r[1]?fmt(d[r[2]]):'–'; s.appendChild(bb); if(r[1]) s.appendChild(document.createTextNode(' ครั้ง')); p.appendChild(s);
+      });
     });
+    $('fsRead').textContent=fmt(views);
+    var fp=$('fsPages'); fp.textContent='';
+    Object.keys(PAGES).forEach(function(k){ if(k==='stats') return; var li=document.createElement('li'),bb=document.createElement('b'); li.textContent=PAGES[k]; bb.textContent=fmt(d[k]); li.appendChild(bb); fp.appendChild(li); });
     $('stNote').textContent='ข้อมูล ณ '+new Date().toLocaleString('th-TH',{dateStyle:'long',timeStyle:'short'});
     [].forEach.call(document.querySelectorAll('main section'),function(s){
       if(!PAGES[s.id]) return;
