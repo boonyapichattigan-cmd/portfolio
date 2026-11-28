@@ -545,6 +545,21 @@ a.zoom::after{content:"กดดูภาพและรายละเอีย
 #pvInfo p{margin:0 0 6px;color:#333}
 #pvInfo .pvv{font-family:var(--font-display);font-size:14px;margin-top:10px}
 #pvInfo .pvv b{color:var(--accent)}
+#navBtn{display:none}
+nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
+@media(min-width:1180px){nav .wrap{flex-wrap:nowrap;justify-content:space-between}nav a{padding:8px 10px;font-size:16px}}
+@media(min-width:760px) and (max-width:1179px){nav .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}nav a{text-align:center;padding:8px 6px}}
+@media(max-width:759px){
+  body.js #navBtn{display:flex;width:100%;justify-content:space-between;align-items:center;gap:12px;background:var(--char);color:#fff;border:0;border-radius:0;padding:12px 20px;font-family:var(--font-display);font-size:17px;font-weight:700;cursor:pointer;text-align:left}
+  #navBtn .nb{flex:none;background:var(--sun);color:#111;padding:4px 14px;font-size:15px}
+  #navBtn .nb::after{content:" ▾"}
+  #navBtn[aria-expanded="true"] .nb::after{content:" ▴"}
+  #navBtn:focus-visible{outline:3px solid var(--sun);outline-offset:-3px}
+  body.js nav .wrap{display:none}
+  body.js nav.open .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding-top:4px;padding-bottom:14px;max-height:calc(100dvh - 60px);overflow:auto}
+  body.js nav.open a{padding:12px 12px;font-size:16px;background:#333;text-align:center}
+  body.js nav.open a.cur{background:var(--sun);color:#111}
+}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -571,7 +586,8 @@ a.zoom::after{content:"กดดูภาพและรายละเอีย
 </header>
 
 <nav aria-label="หมวดผลงาน">
-  <div class="wrap">
+  <button type="button" id="navBtn" aria-expanded="false" aria-controls="navList"><span id="navCur">หน้าหลัก</span><span class="nb">เมนู</span></button>
+  <div class="wrap" id="navList">
     <a href="#home">หน้าหลัก</a>
     <a href="#about">ประวัติ</a>
     <a href="#guide">อังกะลุงมือถือ</a>
@@ -1193,6 +1209,16 @@ a.zoom::after{content:"กดดูภาพและรายละเอีย
   function pvShut(){ if(PV.close) PV.close(); else PV.removeAttribute('open'); }
   $('pvClose').addEventListener('click',function(){ pvShut(); if(PA) PA.focus(); });
   $('pvGet').addEventListener('click',function(){ var dl=PA&&PA.parentNode.querySelector('a[data-track^="dl-"]'); pvShut(); if(dl) gate(dl,dl.getAttribute('data-track')); });
+
+  (function(){
+    var nv=document.querySelector('nav'),bt=$('navBtn'); if(!nv||!bt) return;
+    function label(){ var c=nv.querySelector('a.cur'); $('navCur').textContent=c?c.textContent:'หน้าหลัก'; }
+    function set(o){ nv.classList.toggle('open',o); bt.setAttribute('aria-expanded',o?'true':'false'); }
+    bt.addEventListener('click',function(){ set(!nv.classList.contains('open')); });
+    nv.addEventListener('click',function(e){ if(e.target.closest&&e.target.closest('a')) set(false); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&nv.classList.contains('open')){ set(false); bt.focus(); } });
+    window.addEventListener('hashchange',function(){ setTimeout(label,0); set(false); }); setTimeout(label,0);
+  })();
 })();
 </script>
 </body>
