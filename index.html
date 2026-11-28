@@ -533,6 +533,9 @@ main section.on > h2{animation:rise .5s both}
 #pvBox button{font-family:var(--font-display);font-weight:700;font-size:16px;padding:10px 16px;border:2px solid #222;border-radius:0;background:var(--accent);color:#fff;cursor:pointer}
 #pvBox button.ghost{background:#fff;color:#111}
 #pvBox button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a.zoom{display:block;cursor:zoom-in;position:relative}
+a.zoom:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a.zoom::after{content:"กดดูภาพขยาย";position:absolute;right:0;bottom:0;background:var(--char);color:#fff;font-family:var(--font-display);font-size:12px;padding:2px 8px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -841,80 +844,80 @@ main section.on > h2{animation:rise .5s both}
     </ul>
     <h3 class="yr">เกียรติบัตรและภาพ</h3>
     <div class="grid">
-      <article class="card award">
-        <img src="img/cert-obec-national.jpg" width="1170" height="827" loading="lazy" alt="เกียรติบัตรรางวัลทรงคุณค่า สพฐ. OBEC AWARDS ระดับชาติ เหรียญทอง">
+      <article class="card award" data-item="cert-obec-national">
+<a class="zoom" data-zoom data-track="link-cert-obec-national" data-label="เกียรติบัตรรางวัลทรงคุณค่า สพฐ. OBEC AWARDS ระดับชาติ เหรียญทอง" href="img/cert-obec-national.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-obec-national.jpg" width="1170" height="827" loading="lazy" alt="เกียรติบัตรรางวัลทรงคุณค่า สพฐ. OBEC AWARDS ระดับชาติ เหรียญทอง"></a>
         <div class="tags"><span class="tag kind">รางวัลระดับชาติ</span><span class="tag">เหรียญทอง</span></div>
         <h3>รางวัลทรงคุณค่า สพฐ. (OBEC AWARDS) ระดับชาติ</h3>
         <p>ครูผู้สอนยอดเยี่ยม ระดับมัธยมศึกษาตอนต้น กลุ่มสาระการเรียนรู้ศิลปะ ดนตรี นาฏศิลป์ ด้านนวัตกรรมและเทคโนโลยีเพื่อการเรียนการสอน ครั้งที่ 12 ให้ไว้ ณ วันที่ 29 สิงหาคม 2568</p>
       </article>
-      <article class="card award">
-        <img src="img/cert-moe.jpg" width="1170" height="828" loading="lazy" alt="ประกาศเกียรติคุณบัตรกระทรวงศึกษาธิการ ผลงานระดับดีเยี่ยม">
+      <article class="card award" data-item="cert-moe">
+<a class="zoom" data-zoom data-track="link-cert-moe" data-label="ประกาศเกียรติคุณบัตรกระทรวงศึกษาธิการ ผลงานระดับดีเยี่ยม" href="img/cert-moe.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-moe.jpg" width="1170" height="828" loading="lazy" alt="ประกาศเกียรติคุณบัตรกระทรวงศึกษาธิการ ผลงานระดับดีเยี่ยม"></a>
         <div class="tags"><span class="tag kind">ประกาศเกียรติคุณบัตร</span><span class="tag">ระดับดีเยี่ยม</span></div>
         <h3>ผลงานระดับดีเยี่ยม ด้านกระบวนการส่งเสริมการเรียนรู้และยกระดับคุณภาพการศึกษา</h3>
         <p>การนำเสนอผลงานการปฏิบัติที่ประสบผลสำเร็จตามนโยบายการศึกษาของกระทรวงศึกษาธิการ ประจำปี พ.ศ. 2568 ให้ไว้ ณ วันที่ 8 สิงหาคม 2568</p>
       </article>
-      <article class="card award">
-        <img src="img/cert-art-teacher.jpg" width="1170" height="828" loading="lazy" alt="เกียรติบัตรครูผู้สอนกลุ่มสาระการเรียนรู้ศิลปะดีเด่น">
+      <article class="card award" data-item="cert-art-teacher">
+<a class="zoom" data-zoom data-track="link-cert-art-teacher" data-label="เกียรติบัตรครูผู้สอนกลุ่มสาระการเรียนรู้ศิลปะดีเด่น" href="img/cert-art-teacher.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-art-teacher.jpg" width="1170" height="828" loading="lazy" alt="เกียรติบัตรครูผู้สอนกลุ่มสาระการเรียนรู้ศิลปะดีเด่น"></a>
         <div class="tags"><span class="tag kind">รางวัลระดับจังหวัด</span><span class="tag">ปี 2568</span></div>
         <h3>ครูผู้สอนกลุ่มสาระการเรียนรู้ศิลปะดีเด่น</h3>
         <p>ผ่านการคัดเลือกรางวัลครูผู้สอนดีเด่น ประจำปี 2568 จังหวัดสมุทรปราการ สำนักงานศึกษาธิการจังหวัดสมุทรปราการ ให้ไว้ ณ วันที่ 16 มกราคม 2569</p>
       </article>
-      <article class="card award">
-        <img src="img/cert-khondee.jpg" width="1170" height="828" loading="lazy" alt="เกียรติบัตรผู้วิจัยและพัฒนานวัตกรรมสร้างสรรค์คนดี">
+      <article class="card award" data-item="cert-khondee">
+<a class="zoom" data-zoom data-track="link-cert-khondee" data-label="เกียรติบัตรผู้วิจัยและพัฒนานวัตกรรมสร้างสรรค์คนดี" href="img/cert-khondee.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-khondee.jpg" width="1170" height="828" loading="lazy" alt="เกียรติบัตรผู้วิจัยและพัฒนานวัตกรรมสร้างสรรค์คนดี"></a>
         <div class="tags"><span class="tag kind">โรงเรียนคุณธรรม สพฐ.</span><span class="tag">ปีงบประมาณ 2568</span></div>
         <h3>ผู้วิจัยและพัฒนานวัตกรรมสร้างสรรค์คนดี ด้านการจัดการเรียนการสอน</h3>
         <p>ระดับเขตพื้นที่การศึกษา สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาสมุทรปราการ ให้ไว้ ณ วันที่ 7 ตุลาคม 2568</p>
       </article>
-      <article class="card award">
-        <img src="img/cert-ifte.jpg" width="1170" height="827" loading="lazy" alt="เกียรติบัตรโครงการ Innovation For Thai Education ระดับคุณภาพดีมาก">
+      <article class="card award" data-item="cert-ifte">
+<a class="zoom" data-zoom data-track="link-cert-ifte" data-label="เกียรติบัตรโครงการ Innovation For Thai Education ระดับคุณภาพดีมาก" href="img/cert-ifte.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-ifte.jpg" width="1170" height="827" loading="lazy" alt="เกียรติบัตรโครงการ Innovation For Thai Education ระดับคุณภาพดีมาก"></a>
         <div class="tags"><span class="tag kind">IFTE</span><span class="tag">ปีงบประมาณ 2569</span></div>
         <h3>โครงการ Innovation For Thai Education (IFTE) ระดับคุณภาพดีมาก</h3>
         <p>ประเภทผลงานด้านการจัดการเรียนรู้ ด้านที่ 1 นวัตกรรมพัฒนาทักษะที่เหมาะสมและจำเป็น สำนักงานศึกษาธิการจังหวัดสมุทรปราการ</p>
       </article>
-      <article class="card award">
-        <img src="img/award-obec.jpg" width="749" height="531" loading="lazy" alt="เกียรติบัตรรางวัลสุดยอดครูระดับมัธยมศึกษา จาก สพฐ.">
+      <article class="card award" data-item="award-obec">
+<a class="zoom" data-zoom data-track="link-award-obec" data-label="เกียรติบัตรรางวัลสุดยอดครูระดับมัธยมศึกษา จาก สพฐ." href="img/award-obec.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/award-obec.jpg" width="749" height="531" loading="lazy" alt="เกียรติบัตรรางวัลสุดยอดครูระดับมัธยมศึกษา จาก สพฐ."></a>
         <div class="tags"><span class="tag kind">รางวัล</span><span class="tag">ปีการศึกษา 2567</span></div>
         <h3>รางวัลสุดยอดครูระดับมัธยมศึกษา สังกัด สพฐ.</h3>
         <p>กลุ่มสาระการเรียนรู้ศิลปะ สาขาวิชาดนตรี มอบโดยสำนักงานคณะกรรมการการศึกษาขั้นพื้นฐาน ให้ไว้ ณ วันที่ 7 มกราคม 2568</p>
       </article>
-      <article class="card award">
-        <img src="img/cert-obec-region.jpg" width="1170" height="827" loading="lazy" alt="เกียรติบัตร OBEC AWARDS ระดับภาคกลางและภาคตะวันออก ชนะเลิศเหรียญทอง">
+      <article class="card award" data-item="cert-obec-region">
+<a class="zoom" data-zoom data-track="link-cert-obec-region" data-label="เกียรติบัตร OBEC AWARDS ระดับภาคกลางและภาคตะวันออก ชนะเลิศเหรียญทอง" href="img/cert-obec-region.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-obec-region.jpg" width="1170" height="827" loading="lazy" alt="เกียรติบัตร OBEC AWARDS ระดับภาคกลางและภาคตะวันออก ชนะเลิศเหรียญทอง"></a>
         <div class="tags"><span class="tag kind">รางวัลระดับภาค</span><span class="tag">ชนะเลิศเหรียญทอง</span></div>
         <h3>รางวัลทรงคุณค่า สพฐ. (OBEC AWARDS) ระดับภาคกลางและภาคตะวันออก</h3>
         <p>ครูผู้สอนยอดเยี่ยม ระดับมัธยมศึกษาตอนต้น ด้านนวัตกรรมและเทคโนโลยีเพื่อการเรียนการสอน ครั้งที่ 12 ให้ไว้ ณ วันที่ 30 สิงหาคม 2567</p>
       </article>
-      <article class="card award">
-        <img src="img/cert-khuruchon-insp.jpg" width="1170" height="849" loading="lazy" alt="เกียรติบัตรคุรุชนคนคุณธรรม ระดับเขตตรวจราชการที่ 8">
+      <article class="card award" data-item="cert-khuruchon-insp">
+<a class="zoom" data-zoom data-track="link-cert-khuruchon-insp" data-label="เกียรติบัตรคุรุชนคนคุณธรรม ระดับเขตตรวจราชการที่ 8" href="img/cert-khuruchon-insp.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-khuruchon-insp.jpg" width="1170" height="849" loading="lazy" alt="เกียรติบัตรคุรุชนคนคุณธรรม ระดับเขตตรวจราชการที่ 8"></a>
         <div class="tags"><span class="tag kind">โรงเรียนคุณธรรม สพฐ.</span><span class="tag">ปีงบประมาณ 2567</span></div>
         <h3>คุรุชนคนคุณธรรม ประเภทครูผู้สอน ระดับเขตตรวจราชการที่ 8</h3>
         <p>ได้รับการยกย่องเชิดชูเกียรติให้เป็นแบบอย่างที่ดีต่อสังคม ให้ไว้ ณ วันที่ 13 มกราคม 2568</p>
       </article>
-      <article class="card award">
-        <img src="img/cert-khuruchon-area.jpg" width="1170" height="849" loading="lazy" alt="เกียรติบัตรคุรุชนคนคุณธรรม ระดับเขตพื้นที่การศึกษา">
+      <article class="card award" data-item="cert-khuruchon-area">
+<a class="zoom" data-zoom data-track="link-cert-khuruchon-area" data-label="เกียรติบัตรคุรุชนคนคุณธรรม ระดับเขตพื้นที่การศึกษา" href="img/cert-khuruchon-area.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-khuruchon-area.jpg" width="1170" height="849" loading="lazy" alt="เกียรติบัตรคุรุชนคนคุณธรรม ระดับเขตพื้นที่การศึกษา"></a>
         <div class="tags"><span class="tag kind">โรงเรียนคุณธรรม สพฐ.</span><span class="tag">ปีงบประมาณ 2567</span></div>
         <h3>คุรุชนคนคุณธรรม ประเภทครู ระดับเขตพื้นที่การศึกษา</h3>
         <p>สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาสมุทรปราการ ให้ไว้ ณ วันที่ 26 ธันวาคม 2567</p>
       </article>
-      <article class="card award">
-        <img src="img/cert-krudee.jpg" width="1170" height="849" loading="lazy" alt="เกียรติบัตรครูดีศรีบดินทร ปี 2567">
+      <article class="card award" data-item="cert-krudee">
+<a class="zoom" data-zoom data-track="link-cert-krudee" data-label="เกียรติบัตรครูดีศรีบดินทร ปี 2567" href="img/cert-krudee.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/cert-krudee.jpg" width="1170" height="849" loading="lazy" alt="เกียรติบัตรครูดีศรีบดินทร ปี 2567"></a>
         <div class="tags"><span class="tag kind">รางวัลโรงเรียน</span><span class="tag">วันครู 2567</span></div>
         <h3>ครูดีศรีบดินทร</h3>
         <p>เนื่องในวันครูแห่งชาติ ปี 2567 ให้ไว้ ณ วันที่ 15 มกราคม 2567</p>
       </article>
-      <article class="card award">
-        <img class="cover" src="img/award-teachersday.jpg" width="960" height="642" loading="lazy" alt="ครูเจษฎารับเกียรติบัตรบนเวทีงานวันครู">
+      <article class="card award" data-item="award-teachersday">
+<a class="zoom" data-zoom data-track="link-award-teachersday" data-label="ครูเจษฎารับเกียรติบัตรบนเวทีงานวันครู" href="img/award-teachersday.jpg" title="กดเพื่อดูภาพขยาย"><img class="cover" src="img/award-teachersday.jpg" width="960" height="642" loading="lazy" alt="ครูเจษฎารับเกียรติบัตรบนเวทีงานวันครู"></a>
         <div class="tags"><span class="tag kind">เกียรติบัตร</span><span class="tag">16 มกราคม 2567</span></div>
         <h3>รางวัลข้าราชการครูและบุคลากรทางการศึกษาดีเด่น ด้านการจัดการเรียนรู้</h3>
         <p>รับเกียรติบัตรในงานวันครูแห่งชาติ ครั้งที่ 68 สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาสมุทรปราการ</p>
       </article>
-      <article class="card award">
-        <img src="img/judge-singing.jpg" width="736" height="526" loading="lazy" alt="เกียรติบัตรกรรมการตัดสินการแข่งขันขับร้องเพลงไทย">
+      <article class="card award" data-item="judge-singing">
+<a class="zoom" data-zoom data-track="link-judge-singing" data-label="เกียรติบัตรกรรมการตัดสินการแข่งขันขับร้องเพลงไทย" href="img/judge-singing.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/judge-singing.jpg" width="736" height="526" loading="lazy" alt="เกียรติบัตรกรรมการตัดสินการแข่งขันขับร้องเพลงไทย"></a>
         <div class="tags"><span class="tag kind">กรรมการตัดสิน</span><span class="tag">ปีการศึกษา 2566</span></div>
         <h3>กรรมการตัดสินการแข่งขันขับร้องเพลงไทย ระดับชั้น ม.1–ม.3</h3>
         <p>งานศิลปหัตถกรรมนักเรียน ระดับเขตพื้นที่การศึกษา ครั้งที่ 71 สำนักงานเขตพื้นที่การศึกษาประถมศึกษาสมุทรปราการ เขต 2</p>
       </article>
-      <article class="card award">
-        <img src="img/judge-khong.jpg" width="1100" height="776" loading="lazy" alt="เกียรติบัตรกรรมการตัดสินการแข่งขันเดี่ยวฆ้องวงเล็ก">
+      <article class="card award" data-item="judge-khong">
+<a class="zoom" data-zoom data-track="link-judge-khong" data-label="เกียรติบัตรกรรมการตัดสินการแข่งขันเดี่ยวฆ้องวงเล็ก" href="img/judge-khong.jpg" title="กดเพื่อดูภาพขยาย"><img src="img/judge-khong.jpg" width="1100" height="776" loading="lazy" alt="เกียรติบัตรกรรมการตัดสินการแข่งขันเดี่ยวฆ้องวงเล็ก"></a>
         <div class="tags"><span class="tag kind">กรรมการตัดสิน</span><span class="tag">ปีการศึกษา 2566</span></div>
         <h3>กรรมการตัดสินการแข่งขันเดี่ยวฆ้องวงเล็ก ระดับชั้น ม.1–ม.3</h3>
         <p>งานศิลปหัตถกรรมนักเรียน ระดับเขตพื้นที่การศึกษา ครั้งที่ 71 สำนักงานเขตพื้นที่การศึกษาประถมศึกษาสมุทรปราการ เขต 1</p>
@@ -1096,7 +1099,8 @@ main section.on > h2{animation:rise .5s both}
       if(hasV) views+=num(d[vk]);
       var p=el.querySelector('.itemstat'); if(!p){p=document.createElement('p');p.className='itemstat';el.appendChild(p);}
       p.textContent='';
-      [['กดดู ',hasV,vk],['ดาวน์โหลด ',hasD,dk]].forEach(function(r){
+      var rows=[['กดดู ',hasV,vk]]; if(!el.classList.contains('award')) rows.push(['ดาวน์โหลด ',hasD,dk]);
+      rows.forEach(function(r){
         var s=document.createElement('span'),bb=document.createElement('b'); s.textContent=r[0]; bb.textContent=r[1]?fmt(d[r[2]]):'–'; s.appendChild(bb); if(r[1]) s.appendChild(document.createTextNode(' ครั้ง')); p.appendChild(s);
       });
     });
@@ -1119,10 +1123,10 @@ main section.on > h2{animation:rise .5s both}
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest?e.target.closest('a[data-track]'):null;
     if(!a||a.id==='dgLink') return;
-    if(!U&&a.getAttribute('data-track').indexOf('dl-')!==0&&!a.hasAttribute('data-preview')) return;
+    if(!U&&a.getAttribute('data-track').indexOf('dl-')!==0&&!a.hasAttribute('data-preview')&&!a.hasAttribute('data-zoom')) return;
     var k=a.getAttribute('data-track');
     if(k.indexOf('dl-')===0){ e.preventDefault(); gate(a,k); return; }
-    if(a.hasAttribute('data-preview')){ e.preventDefault(); preview(a); }
+    if(a.hasAttribute('data-preview')||a.hasAttribute('data-zoom')){ e.preventDefault(); preview(a); }
     if(!U) return;
     if(D){ D[k]=num(D[k])+1; render(D); }
     try{ fetch(U+'?action=hit&page='+encodeURIComponent(a.getAttribute('data-track')),{method:'GET',keepalive:true,mode:'no-cors'}); }catch(err){}
@@ -1155,12 +1159,17 @@ main section.on > h2{animation:rise .5s both}
 
   var PV=$('pvBox'),PA=null;
   function preview(a){
-    PA=a; var n=Number(a.getAttribute('data-pages'))||1,t=a.getAttribute('data-total'),base=a.getAttribute('data-preview'),box=$('pvPages');
-    $('pvTitle').textContent='ตัวอย่าง: '+(a.getAttribute('data-label')||'เอกสาร');
-    $('pvNote').textContent='แสดงตัวอย่าง '+n+' หน้า'+(t?' จากทั้งหมด '+t+' หน้า':'')+' กรอกข้อมูลเพื่อดาวน์โหลดฉบับเต็ม';
-    box.textContent='';
-    for(var p=1;p<=n;p++){ var im=document.createElement('img'); im.src=base+'-'+p+'.jpg'; im.alt='ตัวอย่างหน้าที่ '+p; im.loading=p>1?'lazy':'eager'; box.appendChild(im); }
-    var dl=a.parentNode.querySelector('a[data-track^="dl-"]'); $('pvGet').hidden=!dl;
+    PA=a; var box=$('pvPages'); box.textContent='';
+    if(a.hasAttribute('data-zoom')){
+      $('pvTitle').textContent=a.getAttribute('data-label')||'เกียรติบัตร'; $('pvNote').hidden=true; $('pvGet').parentNode.hidden=true;
+      var z=document.createElement('img'); z.src=a.href; z.alt=a.getAttribute('data-label')||''; box.appendChild(z);
+    } else {
+      var n=Number(a.getAttribute('data-pages'))||1,t=a.getAttribute('data-total'),base=a.getAttribute('data-preview');
+      $('pvTitle').textContent='ตัวอย่าง: '+(a.getAttribute('data-label')||'เอกสาร');
+      $('pvNote').hidden=false; $('pvNote').textContent='แสดงตัวอย่าง '+n+' หน้า'+(t?' จากทั้งหมด '+t+' หน้า':'')+' กรอกข้อมูลเพื่อดาวน์โหลดฉบับเต็ม';
+      for(var p=1;p<=n;p++){ var im=document.createElement('img'); im.src=base+'-'+p+'.jpg'; im.alt='ตัวอย่างหน้าที่ '+p; im.loading=p>1?'lazy':'eager'; box.appendChild(im); }
+      var dl=a.parentNode.querySelector('a[data-track^="dl-"]'); $('pvGet').parentNode.hidden=!dl;
+    }
     if(PV.showModal) PV.showModal(); else PV.setAttribute('open',''); PV.scrollTop=0;
   }
   function pvShut(){ if(PV.close) PV.close(); else PV.removeAttribute('open'); }
