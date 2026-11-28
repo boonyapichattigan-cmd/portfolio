@@ -504,9 +504,6 @@ main section.on > h2{animation:rise .5s both}
 .fsbig li{background:#333;padding:12px 14px}
 .fsbig b{display:block;font-size:30px;line-height:1.1;font-weight:800;color:var(--sun);font-variant-numeric:tabular-nums}
 .fsbig span{font-size:13px;color:#ddd}
-.fspages{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
-.fspages li{background:#2c2c2c;color:#ddd;padding:4px 10px}
-.fspages b{color:var(--sun);font-weight:700;margin-left:4px}
 .itemstat{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;font-family:var(--font-display);font-size:13px;font-weight:500}
 .itemstat span{background:var(--char);color:#fff;padding:2px 10px;white-space:nowrap}
 .itemstat b{color:var(--sun);font-weight:700}
@@ -1014,7 +1011,6 @@ main section.on > h2{animation:rise .5s both}
         <li><b id="fsDl">–</b><span>ดาวน์โหลด</span></li>
         <li><b id="fsPage">–</b><span>เข้าชมหน้านี้</span></li>
       </ul>
-      <ul class="fspages" id="fsPages"></ul>
     </div>
   </div>
 </footer>
@@ -1105,8 +1101,6 @@ main section.on > h2{animation:rise .5s both}
       });
     });
     $('fsRead').textContent=fmt(views);
-    var fp=$('fsPages'); fp.textContent='';
-    Object.keys(PAGES).forEach(function(k){ if(k==='stats') return; var li=document.createElement('li'),bb=document.createElement('b'); li.textContent=PAGES[k]; bb.textContent=fmt(d[k]); li.appendChild(bb); fp.appendChild(li); });
     $('stNote').textContent='ข้อมูล ณ '+new Date().toLocaleString('th-TH',{dateStyle:'long',timeStyle:'short'});
     [].forEach.call(document.querySelectorAll('main section'),function(s){
       if(!PAGES[s.id]) return;
