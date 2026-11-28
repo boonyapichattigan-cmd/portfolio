@@ -582,6 +582,12 @@ nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
 .card.vside>img.vcover{grid-column:1;grid-row:1/span 6;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block;align-self:start}
 .card.vside>.itemstat{grid-column:1/-1}
 .card.vside.a4>img.vcover{aspect-ratio:210/297;background:#fff;border:1px solid #bbb}
+.catnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.catnav a{font-family:var(--font-display);font-weight:700;font-size:15px;text-decoration:none;background:var(--char);color:#fff;padding:9px 14px;border:2px solid var(--char)}
+.catnav a b{color:var(--sun);margin-left:4px}
+.catnav a:hover,.catnav a:focus-visible{background:var(--accent);border-color:var(--accent);outline:none}
+.gcount{font-size:14px;font-weight:500;color:var(--muted);margin-left:8px;white-space:nowrap}
+#teaching h3.yr{scroll-margin-top:120px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -850,6 +856,12 @@ nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
   <section id="teaching">
     <h2>สื่อและเอกสารการสอน</h2>
     <p class="intro">แผนการจัดการเรียนรู้ สไลด์ประกอบการสอน และสื่อวิดีโอ สำหรับนักเรียนและครูที่สนใจนำไปใช้</p>
+    <p class="catnav" aria-label="หมวดในหน้านี้">
+      <a href="#teaching" data-jump="t-plans">แผนการสอน <b>6</b></a>
+      <a href="#teaching" data-jump="t-slides">สไลด์ <b>14</b></a>
+      <a href="#teaching" data-jump="t-videos">วิดีโอ <b>4</b></a>
+    </p>
+    <h3 class="yr" id="t-plans" tabindex="-1">แผนการจัดการเรียนรู้และประมวลรายวิชา <span class="gcount">6 รายการ</span></h3>
     <div class="grid">
       <article class="card vside a4" data-item="plan-art5">
         <img class="vcover" src="img/plan-art5.jpg" width="420" height="594" loading="lazy" alt="หน้าปก ประมวลรายวิชาและแผนการจัดการเรียนรู้ ศิลปะ 5 ศ23101">
@@ -893,30 +905,36 @@ nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
         <p>ประมวลรายวิชาอิงมาตรฐาน ฉบับปีการศึกษา 2567: คำอธิบายรายวิชา การวิเคราะห์มาตรฐานและตัวชี้วัด โครงสร้างรายวิชา กำหนดการสอน และการวัดประเมินผล รวม 11 หน้า</p>
         <p class="go"><a data-track="link-syllabus-art4-2567" data-preview="files/preview/syllabus-art4-m5-2-2567" data-pages="4" data-total="11" data-label="ประมวลรายวิชา ศิลปะ 4 ศ32102 ปีการศึกษา 2567" href="files/preview/syllabus-art4-m5-2-2567-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-syllabus-art4-2567" data-label="ประมวลรายวิชา ศิลปะ 4 ศ32102 ปีการศึกษา 2567 (PDF 11 หน้า)" href="files/syllabus-art4-m5-2-2567.pdf">ดาวน์โหลด PDF</a></p>
       </article>
-      <article class="card vside" data-item="short-bell">
-        <img class="vcover" src="img/short-bell.jpg" width="540" height="960" loading="lazy" alt="ภาพปกละครสั้น กระดิ่งหน้าประตูเมือง หญิงสาวยืนมองกระดิ่งสำริดที่แขวนหน้าประตูเมือง">
-        <div class="tags"><span class="tag kind">วิดีโอสั้น</span><span class="tag">ประวัติศาสตร์สุโขทัย</span></div>
-        <h3>กระดิ่งหน้าประตูเมืองสุโขทัย</h3>
-        <p>ละครสั้นประวัติศาสตร์ เผยแพร่ทาง YouTube Shorts ช่อง "ห้องเก็บเรื่องเล่า"</p>
-        <p class="go"><a data-track="link-short-bell" data-label="ละครสั้น กระดิ่งหน้าประตูเมืองสุโขทัย" href="https://youtube.com/shorts/foLKcCAaqyk" target="_blank" rel="noopener">ชมวิดีโอบน YouTube</a></p>
+    </div>
+    <h3 class="yr" id="t-slides" tabindex="-1">สไลด์ประกอบการสอน <span class="gcount">14 รายการ</span></h3>
+    <div class="grid">
+      <article class="card has-img" data-item="slide-notation">
+        <img src="img/slide-notation.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ อ่าน เขียนโน้ตดนตรีไทย ชั้นมัธยมศึกษาปีที่ 5">
+        <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">ดนตรีไทย ม.5</span></div>
+        <h3>อ่าน เขียนโน้ตดนตรีไทย</h3>
+        <p>สไลด์ประกอบการสอน 12 หน้า: วัตถุประสงค์ของการบันทึกโน้ตเพลงไทย สัญลักษณ์แทนระดับเสียงและตำแหน่งเสียง ห้องเพลง จังหวะยก-ตก ตัวอย่างโน้ตเพลงลาวพุงขาว 2 ชั้น และกิจกรรมแต่งทำนอง</p>
+        <p class="go"><a data-track="link-slide-notation" data-preview="files/preview/thai-notation" data-pages="4" data-total="12" data-label="สไลด์ อ่าน เขียนโน้ตดนตรีไทย" href="files/preview/thai-notation-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-notation" data-label="สไลด์ อ่าน เขียนโน้ตดนตรีไทย (PDF 12 หน้า)" href="files/thai-notation-slides.pdf">ดาวน์โหลด PDF</a></p>
       </article>
-      <article class="card" data-item="clip-notation">
-        <div class="tags"><span class="tag kind">คลิปการสอน</span><span class="tag">ประกอบการขอเลื่อนวิทยฐานะครูชำนาญการ</span></div>
-        <h3>การจัดการเรียนรู้ เรื่อง การบันทึกโน้ตเพลงไทย</h3>
-        <p>วิดีโอบันทึกการจัดการเรียนรู้ในชั้นเรียน ใช้ประกอบการขอมีวิทยฐานะครูชำนาญการ เนื้อหาเดียวกับสไลด์ "อ่าน เขียนโน้ตดนตรีไทย"</p>
-        <p class="go"><a data-track="link-clip-notation" data-label="คลิปการสอน การบันทึกโน้ตเพลงไทย" href="https://youtu.be/vhvW8PKL58Y" target="_blank" rel="noopener">ชมคลิปบน YouTube</a></p>
+      <article class="card has-img" data-item="slide-ensemble">
+        <img src="img/slide-ensemble.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ ดนตรี-นาฏศิลป์ ม.3 สื่อการสอนในชั้นเรียนและออนไลน์">
+        <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">ดนตรี-นาฏศิลป์ ม.3</span></div>
+        <h3>การบรรเลงดนตรีไทย</h3>
+        <p>สไลด์ประกอบการสอน 11 หน้า หน่วยที่ 2 พื้นฐานดนตรีไทย: หลักการบรรเลงดนตรีไทย การบรรเลงเดี่ยว การบรรเลงรวมวง การบรรเลงประกอบการแสดง และหลักปฏิบัติ</p>
+        <p class="go"><a data-track="link-slide-ensemble" data-preview="files/preview/thai-ensemble-m3" data-pages="4" data-total="11" data-label="สไลด์ การบรรเลงดนตรีไทย" href="files/preview/thai-ensemble-m3-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-ensemble" data-label="สไลด์ การบรรเลงดนตรีไทย (PDF 11 หน้า)" href="files/thai-ensemble-m3-slides.pdf">ดาวน์โหลด PDF</a></p>
       </article>
-      <article class="card" data-item="clip-western-history">
-        <div class="tags"><span class="tag kind">วิดีโอ</span><span class="tag">ดนตรีสากล</span></div>
-        <h3>ประวัติศาสตร์ดนตรีตะวันตก</h3>
-        <p>วิดีโอสื่อการเรียนรู้เรื่องประวัติศาสตร์ดนตรีตะวันตก เผยแพร่ทาง YouTube ช่อง "The Story Vault : ห้องเก็บเรื่องเล่า"</p>
-        <p class="go"><a data-track="link-clip-western-history" data-label="วิดีโอ ประวัติศาสตร์ดนตรีตะวันตก" href="https://youtu.be/ACYrHhrDAbI" target="_blank" rel="noopener">ชมวิดีโอบน YouTube</a></p>
+      <article class="card has-img" data-item="slide-singing">
+        <img src="img/slide-singing.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ ดนตรี-นาฏศิลป์ ม.1 สื่อการสอนในชั้นเรียนและออนไลน์">
+        <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">ดนตรี-นาฏศิลป์ ม.1</span></div>
+        <h3>การขับร้องเพลงไทย</h3>
+        <p>สไลด์ประกอบการสอน 10 หน้า หน่วยที่ 1 วงดนตรีและบทเพลง: การขับร้องเดี่ยว การขับร้องหมู่ การขับร้องประกอบการแสดง และข้อควรปฏิบัติในการขับร้องเพลงไทย</p>
+        <p class="go"><a data-track="link-slide-singing" data-preview="files/preview/thai-singing-m1" data-pages="4" data-total="10" data-label="สไลด์ การขับร้องเพลงไทย" href="files/preview/thai-singing-m1-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-singing" data-label="สไลด์ การขับร้องเพลงไทย (PDF 10 หน้า)" href="files/thai-singing-m1-slides.pdf">ดาวน์โหลด PDF</a></p>
       </article>
-      <article class="card" data-item="clip-kind-rabbit">
-        <div class="tags"><span class="tag kind">วิดีโอ</span><span class="tag">นิทานสำหรับเด็กอนุบาล</span></div>
-        <h3>นิทานสอนใจ กระต่ายน้อยใจดี</h3>
-        <p>นิทานก่อนนอนสำหรับเด็กอนุบาล เรื่องการแบ่งปัน เผยแพร่ทาง YouTube ช่อง "The Story Vault : ห้องเก็บเรื่องเล่า"</p>
-        <p class="go"><a data-track="link-clip-kind-rabbit" data-label="นิทานสอนใจ กระต่ายน้อยใจดี" href="https://youtu.be/AhVyeXnzA34" target="_blank" rel="noopener">ชมวิดีโอบน YouTube</a></p>
+      <article class="card has-img" data-item="slide-music-events">
+        <img src="img/slide-music-events.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ ดนตรี-นาฏศิลป์ ม.2 สื่อการสอนในชั้นเรียนและออนไลน์">
+        <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">ดนตรี-นาฏศิลป์ ม.2</span></div>
+        <h3>เหตุการณ์ประวัติศาสตร์กับการเปลี่ยนแปลงทางดนตรีในประเทศไทย</h3>
+        <p>สไลด์ประกอบการสอน 11 หน้า หน่วยที่ 1 ดนตรีกับสังคมและวัฒนธรรม: การเปลี่ยนแปลงทางการเมืองกับงานดนตรี และการเปลี่ยนแปลงทางเทคโนโลยีกับงานดนตรี</p>
+        <p class="go"><a data-track="link-slide-music-events" data-preview="files/preview/thai-music-history-events" data-pages="4" data-total="11" data-label="สไลด์ เหตุการณ์ประวัติศาสตร์กับการเปลี่ยนแปลงทางดนตรีในประเทศไทย" href="files/preview/thai-music-history-events-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-music-events" data-label="สไลด์ เหตุการณ์ประวัติศาสตร์กับการเปลี่ยนแปลงทางดนตรีในประเทศไทย (PDF 11 หน้า)" href="files/thai-music-history-events-slides.pdf">ดาวน์โหลด PDF</a></p>
       </article>
       <article class="card has-img" data-item="slide-western">
         <img src="img/slide-western.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ ประวัติดนตรีตะวันตก: การเดินทางผ่านกาลเวลา">
@@ -924,13 +942,6 @@ nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
         <h3>ประวัติดนตรีตะวันตก</h3>
         <p>สไลด์ประกอบการสอน 17 หน้า: 7 ยุคสมัยของดนตรีตะวันตก ตั้งแต่ยุคกลาง เรเนสซองส์ บาโรก คลาสสิก โรแมนติก อิมเพรสชันนิสม์ ถึงศตวรรษที่ 20 พร้อมคีตกวีสำคัญของแต่ละยุค</p>
         <p class="go"><a data-track="link-slide-western" data-preview="files/preview/western-music-history" data-pages="4" data-total="17" data-label="สไลด์ ประวัติดนตรีตะวันตก" href="files/preview/western-music-history-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-western" data-label="สไลด์ ประวัติดนตรีตะวันตก (PDF 17 หน้า)" href="files/western-music-history-slides.pdf">ดาวน์โหลด PDF</a></p>
-      </article>
-      <article class="card has-img" data-item="slide-notation">
-        <img src="img/slide-notation.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ อ่าน เขียนโน้ตดนตรีไทย ชั้นมัธยมศึกษาปีที่ 5">
-        <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">ดนตรีไทย ม.5</span></div>
-        <h3>อ่าน เขียนโน้ตดนตรีไทย</h3>
-        <p>สไลด์ประกอบการสอน 12 หน้า: วัตถุประสงค์ของการบันทึกโน้ตเพลงไทย สัญลักษณ์แทนระดับเสียงและตำแหน่งเสียง ห้องเพลง จังหวะยก-ตก ตัวอย่างโน้ตเพลงลาวพุงขาว 2 ชั้น และกิจกรรมแต่งทำนอง</p>
-        <p class="go"><a data-track="link-slide-notation" data-preview="files/preview/thai-notation" data-pages="4" data-total="12" data-label="สไลด์ อ่าน เขียนโน้ตดนตรีไทย" href="files/preview/thai-notation-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-notation" data-label="สไลด์ อ่าน เขียนโน้ตดนตรีไทย (PDF 12 หน้า)" href="files/thai-notation-slides.pdf">ดาวน์โหลด PDF</a></p>
       </article>
       <article class="card has-img" data-item="slide-dance">
         <img src="img/slide-dance.jpg" width="879" height="491" loading="lazy" alt="หน้าปกสไลด์ นาฏศิลป์ไทย: มรดกทางวัฒนธรรมและการแสดง">
@@ -988,33 +999,40 @@ nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
         <p>สไลด์ประกอบการสอน 15 หน้า: อุตสาหกรรมสร้างสรรค์ไทย อาชีพทัศนศิลป์ 5 กลุ่มหลัก ทักษะที่จำเป็น AI กับงานทัศนศิลป์และจรรยาบรรณ เส้นทางการศึกษาหลังจบ ม.3 และภาระงาน</p>
         <p class="go"><a data-track="link-slide-art-careers" data-preview="files/preview/art-careers" data-pages="4" data-total="15" data-label="สไลด์ ทัศนศิลป์สร้างอาชีพ" href="files/preview/art-careers-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-art-careers" data-label="สไลด์ ทัศนศิลป์สร้างอาชีพ (PDF 15 หน้า)" href="files/art-careers-slides.pdf">ดาวน์โหลด PDF</a></p>
       </article>
-      <article class="card has-img" data-item="slide-singing">
-        <img src="img/slide-singing.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ ดนตรี-นาฏศิลป์ ม.1 สื่อการสอนในชั้นเรียนและออนไลน์">
-        <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">ดนตรี-นาฏศิลป์ ม.1</span></div>
-        <h3>การขับร้องเพลงไทย</h3>
-        <p>สไลด์ประกอบการสอน 10 หน้า หน่วยที่ 1 วงดนตรีและบทเพลง: การขับร้องเดี่ยว การขับร้องหมู่ การขับร้องประกอบการแสดง และข้อควรปฏิบัติในการขับร้องเพลงไทย</p>
-        <p class="go"><a data-track="link-slide-singing" data-preview="files/preview/thai-singing-m1" data-pages="4" data-total="10" data-label="สไลด์ การขับร้องเพลงไทย" href="files/preview/thai-singing-m1-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-singing" data-label="สไลด์ การขับร้องเพลงไทย (PDF 10 หน้า)" href="files/thai-singing-m1-slides.pdf">ดาวน์โหลด PDF</a></p>
-      </article>
-      <article class="card has-img" data-item="slide-music-events">
-        <img src="img/slide-music-events.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ ดนตรี-นาฏศิลป์ ม.2 สื่อการสอนในชั้นเรียนและออนไลน์">
-        <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">ดนตรี-นาฏศิลป์ ม.2</span></div>
-        <h3>เหตุการณ์ประวัติศาสตร์กับการเปลี่ยนแปลงทางดนตรีในประเทศไทย</h3>
-        <p>สไลด์ประกอบการสอน 11 หน้า หน่วยที่ 1 ดนตรีกับสังคมและวัฒนธรรม: การเปลี่ยนแปลงทางการเมืองกับงานดนตรี และการเปลี่ยนแปลงทางเทคโนโลยีกับงานดนตรี</p>
-        <p class="go"><a data-track="link-slide-music-events" data-preview="files/preview/thai-music-history-events" data-pages="4" data-total="11" data-label="สไลด์ เหตุการณ์ประวัติศาสตร์กับการเปลี่ยนแปลงทางดนตรีในประเทศไทย" href="files/preview/thai-music-history-events-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-music-events" data-label="สไลด์ เหตุการณ์ประวัติศาสตร์กับการเปลี่ยนแปลงทางดนตรีในประเทศไทย (PDF 11 หน้า)" href="files/thai-music-history-events-slides.pdf">ดาวน์โหลด PDF</a></p>
-      </article>
-      <article class="card has-img" data-item="slide-ensemble">
-        <img src="img/slide-ensemble.jpg" width="920" height="518" loading="lazy" alt="หน้าปกสไลด์ ดนตรี-นาฏศิลป์ ม.3 สื่อการสอนในชั้นเรียนและออนไลน์">
-        <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">ดนตรี-นาฏศิลป์ ม.3</span></div>
-        <h3>การบรรเลงดนตรีไทย</h3>
-        <p>สไลด์ประกอบการสอน 11 หน้า หน่วยที่ 2 พื้นฐานดนตรีไทย: หลักการบรรเลงดนตรีไทย การบรรเลงเดี่ยว การบรรเลงรวมวง การบรรเลงประกอบการแสดง และหลักปฏิบัติ</p>
-        <p class="go"><a data-track="link-slide-ensemble" data-preview="files/preview/thai-ensemble-m3" data-pages="4" data-total="11" data-label="สไลด์ การบรรเลงดนตรีไทย" href="files/preview/thai-ensemble-m3-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-ensemble" data-label="สไลด์ การบรรเลงดนตรีไทย (PDF 11 หน้า)" href="files/thai-ensemble-m3-slides.pdf">ดาวน์โหลด PDF</a></p>
-      </article>
       <article class="card has-img" data-item="slide-data">
         <img src="img/slide-data.jpg" width="879" height="491" loading="lazy" alt="หน้าปกสไลด์ เรื่องเล่าจากข้อมูล: การเก็บรวบรวมและนำเสนอข้อมูล (Data Storytelling)">
         <div class="tags"><span class="tag kind">สไลด์การสอน</span><span class="tag">IS ม.1</span></div>
         <h3>เรื่องเล่าจากข้อมูล: การเก็บรวบรวมและนำเสนอข้อมูล</h3>
         <p>สไลด์ประกอบการสอน 11 หน้า สำหรับรายวิชา IS: ประเภทของข้อมูล วิธีเก็บรวบรวมข้อมูล การเขียนวิธีดำเนินการศึกษา ร้อยละและค่าเฉลี่ย และการนำเสนอด้วยแผนภูมิแท่ง</p>
         <p class="go"><a data-track="link-slide-data" data-preview="files/preview/data-storytelling" data-pages="4" data-total="11" data-label="สไลด์ เรื่องเล่าจากข้อมูล: การเก็บรวบรวมและนำเสนอข้อมูล" href="files/preview/data-storytelling-1.jpg">ดูตัวอย่าง</a> &nbsp; <a class="plain" data-track="dl-slide-data" data-label="สไลด์ เรื่องเล่าจากข้อมูล: การเก็บรวบรวมและนำเสนอข้อมูล (PDF 11 หน้า)" href="files/data-storytelling-slides.pdf">ดาวน์โหลด PDF</a></p>
+      </article>
+    </div>
+    <h3 class="yr" id="t-videos" tabindex="-1">วิดีโอ <span class="gcount">4 รายการ</span></h3>
+    <div class="grid">
+      <article class="card" data-item="clip-notation">
+        <div class="tags"><span class="tag kind">คลิปการสอน</span><span class="tag">ประกอบการขอเลื่อนวิทยฐานะครูชำนาญการ</span></div>
+        <h3>การจัดการเรียนรู้ เรื่อง การบันทึกโน้ตเพลงไทย</h3>
+        <p>วิดีโอบันทึกการจัดการเรียนรู้ในชั้นเรียน ใช้ประกอบการขอมีวิทยฐานะครูชำนาญการ เนื้อหาเดียวกับสไลด์ "อ่าน เขียนโน้ตดนตรีไทย"</p>
+        <p class="go"><a data-track="link-clip-notation" data-label="คลิปการสอน การบันทึกโน้ตเพลงไทย" href="https://youtu.be/vhvW8PKL58Y" target="_blank" rel="noopener">ชมคลิปบน YouTube</a></p>
+      </article>
+      <article class="card" data-item="clip-western-history">
+        <div class="tags"><span class="tag kind">วิดีโอ</span><span class="tag">ดนตรีสากล</span></div>
+        <h3>ประวัติศาสตร์ดนตรีตะวันตก</h3>
+        <p>วิดีโอสื่อการเรียนรู้เรื่องประวัติศาสตร์ดนตรีตะวันตก เผยแพร่ทาง YouTube ช่อง "The Story Vault : ห้องเก็บเรื่องเล่า"</p>
+        <p class="go"><a data-track="link-clip-western-history" data-label="วิดีโอ ประวัติศาสตร์ดนตรีตะวันตก" href="https://youtu.be/ACYrHhrDAbI" target="_blank" rel="noopener">ชมวิดีโอบน YouTube</a></p>
+      </article>
+      <article class="card vside" data-item="short-bell">
+        <img class="vcover" src="img/short-bell.jpg" width="540" height="960" loading="lazy" alt="ภาพปกละครสั้น กระดิ่งหน้าประตูเมือง หญิงสาวยืนมองกระดิ่งสำริดที่แขวนหน้าประตูเมือง">
+        <div class="tags"><span class="tag kind">วิดีโอสั้น</span><span class="tag">ประวัติศาสตร์สุโขทัย</span></div>
+        <h3>กระดิ่งหน้าประตูเมืองสุโขทัย</h3>
+        <p>ละครสั้นประวัติศาสตร์ เผยแพร่ทาง YouTube Shorts ช่อง "ห้องเก็บเรื่องเล่า"</p>
+        <p class="go"><a data-track="link-short-bell" data-label="ละครสั้น กระดิ่งหน้าประตูเมืองสุโขทัย" href="https://youtube.com/shorts/foLKcCAaqyk" target="_blank" rel="noopener">ชมวิดีโอบน YouTube</a></p>
+      </article>
+      <article class="card" data-item="clip-kind-rabbit">
+        <div class="tags"><span class="tag kind">วิดีโอ</span><span class="tag">นิทานสำหรับเด็กอนุบาล</span></div>
+        <h3>นิทานสอนใจ กระต่ายน้อยใจดี</h3>
+        <p>นิทานก่อนนอนสำหรับเด็กอนุบาล เรื่องการแบ่งปัน เผยแพร่ทาง YouTube ช่อง "The Story Vault : ห้องเก็บเรื่องเล่า"</p>
+        <p class="go"><a data-track="link-clip-kind-rabbit" data-label="นิทานสอนใจ กระต่ายน้อยใจดี" href="https://youtu.be/AhVyeXnzA34" target="_blank" rel="noopener">ชมวิดีโอบน YouTube</a></p>
       </article>
     </div>
   </section>
@@ -1403,6 +1421,13 @@ nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
     document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&nv.classList.contains('open')){ set(false); bt.focus(); } });
     window.addEventListener('hashchange',function(){ setTimeout(label,0); set(false); }); setTimeout(label,0);
   })();
+
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[data-jump]'):null; if(!a) return;
+    e.preventDefault(); var t=$(a.getAttribute('data-jump')); if(!t) return;
+    var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    t.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'}); t.focus({preventScroll:true});
+  });
 })();
 </script>
 </body>
