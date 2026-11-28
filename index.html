@@ -525,6 +525,17 @@ main section.on > h2{animation:rise .5s both}
 #dlGate button,#dlGate .dgdl{font-family:var(--font-display);font-weight:700;font-size:16px;padding:12px 18px;border:2px solid #222;border-radius:0;background:var(--accent);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
 #dlGate button.ghost{background:#fff;color:#111}
 #dlGate button[disabled]{opacity:.6;cursor:progress}
+#pvBox{border:0;padding:0;width:min(760px,calc(100vw - 16px));max-height:calc(100dvh - 16px);background:#fff;color:#111;border-top:8px solid var(--accent);overflow:auto}
+#pvBox::backdrop{background:rgba(0,0,0,.7)}
+#pvBox .pvhead{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;padding:12px 16px;border-bottom:2px solid #222}
+#pvBox h2{margin:0;font-size:19px}
+#pvBox .pvnote{margin:0;padding:10px 16px;font-size:14px;background:var(--bg)}
+#pvPages{display:grid;gap:12px;padding:12px;background:#888}
+#pvPages img{display:block;width:100%;height:auto;background:#fff}
+#pvBox .pvfoot{position:sticky;bottom:0;background:#fff;padding:12px 16px;border-top:2px solid #222}
+#pvBox button{font-family:var(--font-display);font-weight:700;font-size:16px;padding:10px 16px;border:2px solid #222;border-radius:0;background:var(--accent);color:#fff;cursor:pointer}
+#pvBox button.ghost{background:#fff;color:#111}
+#pvBox button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -818,7 +829,7 @@ main section.on > h2{animation:rise .5s both}
     <ul class="list">
       <li><span class="t">รางวัลชนะเลิศ เหรียญทอง รางวัลทรงคุณค่า สพฐ. (OBEC AWARDS) ระดับภาคกลางและภาคตะวันออก</span><span class="m">ครูผู้สอนยอดเยี่ยม ระดับมัธยมศึกษาตอนต้น กลุ่มสาระการเรียนรู้ศิลปะ ดนตรี นาฏศิลป์ ด้านนวัตกรรมและเทคโนโลยีเพื่อการเรียนการสอน และเป็นตัวแทนเข้าแข่งขันระดับชาติ</span></li>
       <li><span class="t">รางวัลสุดยอดครูระดับมัธยมศึกษา สังกัด สพฐ.</span><span class="m">กลุ่มสาระการเรียนรู้ศิลปะ สาขาวิชาดนตรี</span></li>
-      <li data-item="khuruchon"><span class="t">รางวัลคุรุชน คนคุณธรรม ระดับคุณภาพดีเยี่ยม</span><span class="m">โครงการโรงเรียนคุณธรรม สพฐ. ประเภทครู ระดับเขตพื้นที่การศึกษา และระดับเขตตรวจราชการที่ 8 ประจำปีงบประมาณ พ.ศ. 2567</span><span class="m"><a data-track="dl-khuruchon" data-label="เอกสารประกอบการพิจารณา รางวัลคุรุชน คนคุณธรรม" href="files/khuruchon-khunnatham.pdf">ดาวน์โหลดเอกสารประกอบการพิจารณา (PDF 22 หน้า)</a></span></li>
+      <li data-item="khuruchon"><span class="t">รางวัลคุรุชน คนคุณธรรม ระดับคุณภาพดีเยี่ยม</span><span class="m">โครงการโรงเรียนคุณธรรม สพฐ. ประเภทครู ระดับเขตพื้นที่การศึกษา และระดับเขตตรวจราชการที่ 8 ประจำปีงบประมาณ พ.ศ. 2567</span><span class="m"><a data-track="link-khuruchon" data-preview="files/preview/khuruchon" data-pages="4" data-total="22" data-label="เอกสารประกอบการพิจารณา รางวัลคุรุชน คนคุณธรรม" href="files/preview/khuruchon-1.jpg">ดูตัวอย่าง</a> &nbsp;·&nbsp; <a data-track="dl-khuruchon" data-label="เอกสารประกอบการพิจารณา รางวัลคุรุชน คนคุณธรรม" href="files/khuruchon-khunnatham.pdf">ดาวน์โหลดเอกสารประกอบการพิจารณา (PDF 22 หน้า)</a></span></li>
       <li><span class="t">รางวัลข้าราชการครูและบุคลากรทางการศึกษาดีเด่น ด้านนวัตกรรม</span><span class="m">เนื่องในวันครูแห่งชาติ ปี 2568 <span class="todo inline">รอเติม: หน่วยงานที่มอบ</span></span></li>
     </ul>
     <h3 class="yr">ปีการศึกษา 2566</h3>
@@ -960,6 +971,12 @@ main section.on > h2{animation:rise .5s both}
 
 </main>
 
+<dialog id="pvBox" aria-labelledby="pvTitle">
+  <div class="pvhead"><h2 id="pvTitle">ตัวอย่างเอกสาร</h2><button type="button" id="pvClose" class="ghost">ปิด</button></div>
+  <p class="pvnote" id="pvNote"></p>
+  <div id="pvPages"></div>
+  <div class="pvfoot"><button type="button" id="pvGet">ดาวน์โหลดฉบับเต็ม</button></div>
+</dialog>
 <dialog id="dlGate" aria-labelledby="dgTitle">
   <form id="dgForm" novalidate>
     <h2 id="dgTitle">กรอกข้อมูลก่อนดาวน์โหลด</h2>
@@ -1108,9 +1125,11 @@ main section.on > h2{animation:rise .5s both}
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest?e.target.closest('a[data-track]'):null;
     if(!a||a.id==='dgLink') return;
-    if(!U&&a.getAttribute('data-track').indexOf('dl-')!==0) return;
+    if(!U&&a.getAttribute('data-track').indexOf('dl-')!==0&&!a.hasAttribute('data-preview')) return;
     var k=a.getAttribute('data-track');
     if(k.indexOf('dl-')===0){ e.preventDefault(); gate(a,k); return; }
+    if(a.hasAttribute('data-preview')){ e.preventDefault(); preview(a); }
+    if(!U) return;
     if(D){ D[k]=num(D[k])+1; render(D); }
     try{ fetch(U+'?action=hit&page='+encodeURIComponent(a.getAttribute('data-track')),{method:'GET',keepalive:true,mode:'no-cors'}); }catch(err){}
   });
@@ -1139,6 +1158,20 @@ main section.on > h2{animation:rise .5s both}
       var l=$('dgLink'); l.href=GA.href; $('dgForm').hidden=true; $('dgDone').hidden=false; l.focus();
     }).catch(function(){ $('dgSend').disabled=false; er.textContent='ส่งข้อมูลไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง'; er.hidden=false; });
   });
+
+  var PV=$('pvBox'),PA=null;
+  function preview(a){
+    PA=a; var n=Number(a.getAttribute('data-pages'))||1,t=a.getAttribute('data-total'),base=a.getAttribute('data-preview'),box=$('pvPages');
+    $('pvTitle').textContent='ตัวอย่าง: '+(a.getAttribute('data-label')||'เอกสาร');
+    $('pvNote').textContent='แสดงตัวอย่าง '+n+' หน้า'+(t?' จากทั้งหมด '+t+' หน้า':'')+' กรอกข้อมูลเพื่อดาวน์โหลดฉบับเต็ม';
+    box.textContent='';
+    for(var p=1;p<=n;p++){ var im=document.createElement('img'); im.src=base+'-'+p+'.jpg'; im.alt='ตัวอย่างหน้าที่ '+p; im.loading=p>1?'lazy':'eager'; box.appendChild(im); }
+    var dl=a.parentNode.querySelector('a[data-track^="dl-"]'); $('pvGet').hidden=!dl;
+    if(PV.showModal) PV.showModal(); else PV.setAttribute('open',''); PV.scrollTop=0;
+  }
+  function pvShut(){ if(PV.close) PV.close(); else PV.removeAttribute('open'); }
+  $('pvClose').addEventListener('click',function(){ pvShut(); if(PA) PA.focus(); });
+  $('pvGet').addEventListener('click',function(){ var dl=PA&&PA.parentNode.querySelector('a[data-track^="dl-"]'); pvShut(); if(dl) gate(dl,dl.getAttribute('data-track')); });
 })();
 </script>
 </body>
