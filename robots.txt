@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /portfolio/files/
+
+Sitemap: https://boonyapichattigan-cmd.github.io/portfolio/sitemap.xml
