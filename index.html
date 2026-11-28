@@ -185,11 +185,11 @@ img{max-width:100%}
 
 img.photo{object-fit:cover;padding:0;height:auto;display:block}
 .card.award{padding-top:0;overflow:hidden}
-.card.award>img{
+.card.award>img,.card.award>a.zoom>img{
   display:block;width:calc(100% + 40px);max-width:none;margin:0 -20px 6px;height:auto;
   aspect-ratio:7/5;object-fit:contain;background:var(--soft);
 }
-.card.award>img.cover{object-fit:cover}
+.card.award>img.cover,.card.award>a.zoom>img.cover{object-fit:cover}
 
 .yr{font-family:var(--font-display);font-weight:500;font-size:20px;color:var(--accent);margin:30px 0 -10px}
 .yr+.grid{margin-top:22px}
@@ -328,7 +328,7 @@ section h2::after{display:none}
 .card .go a{background:var(--sun);color:#111;font-family:var(--font-display);font-weight:500}
 .card .go a.plain{background:none;color:var(--sun)}
 .card .todo.inline{background:transparent;border-color:rgba(255,255,255,.5);color:#eee}
-.card.award>img{background:#111}
+.card.award>img,.card.award>a.zoom>img{background:#111}
 .list,dl,.hl{border:0;border-left:6px solid var(--accent)}
 .list .t{font-weight:500}
 dt{font-family:var(--font-display);font-weight:500}
@@ -535,7 +535,16 @@ main section.on > h2{animation:rise .5s both}
 #pvBox button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 a.zoom{display:block;cursor:zoom-in;position:relative}
 a.zoom:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-a.zoom::after{content:"กดดูภาพขยาย";position:absolute;right:0;bottom:0;background:var(--char);color:#fff;font-family:var(--font-display);font-size:12px;padding:2px 8px}
+a.zoom::after{content:"กดดูภาพและรายละเอียด";position:absolute;right:-20px;bottom:6px;background:var(--char);color:#fff;font-family:var(--font-display);font-size:12px;padding:2px 8px}
+#pvPages.one{background:#111;padding:0}
+#pvPages.one img{max-height:70dvh;object-fit:contain}
+#pvInfo{padding:16px 18px 20px}
+#pvInfo .tags{margin:0 0 8px}
+#pvInfo .tag:not(.kind){color:#111;border:1px solid #222;background:#fff}
+#pvInfo h3{margin:0 0 6px;font-size:20px;line-height:1.3}
+#pvInfo p{margin:0 0 6px;color:#333}
+#pvInfo .pvv{font-family:var(--font-display);font-size:14px;margin-top:10px}
+#pvInfo .pvv b{color:var(--accent)}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -975,6 +984,7 @@ a.zoom::after{content:"กดดูภาพขยาย";position:absolute;righ
   <div class="pvhead"><h2 id="pvTitle">ตัวอย่างเอกสาร</h2><button type="button" id="pvClose" class="ghost">ปิด</button></div>
   <p class="pvnote" id="pvNote"></p>
   <div id="pvPages"></div>
+  <div id="pvInfo" hidden></div>
   <div class="pvfoot"><button type="button" id="pvGet">ดาวน์โหลดฉบับเต็ม</button></div>
 </dialog>
 <dialog id="dlGate" aria-labelledby="dgTitle">
@@ -1163,7 +1173,15 @@ a.zoom::after{content:"กดดูภาพขยาย";position:absolute;righ
     if(a.hasAttribute('data-zoom')){
       $('pvTitle').textContent=a.getAttribute('data-label')||'เกียรติบัตร'; $('pvNote').hidden=true; $('pvGet').parentNode.hidden=true;
       var z=document.createElement('img'); z.src=a.href; z.alt=a.getAttribute('data-label')||''; box.appendChild(z);
+      box.className='one'; var info=$('pvInfo'),card=a.closest('[data-item]'); info.textContent=''; info.hidden=false;
+      if(card){
+        var tg=card.querySelector('.tags'); if(tg){ var t2=document.createElement('div'); t2.className='tags'; [].forEach.call(tg.children,function(s){ var c=document.createElement('span'); c.className=s.className; c.textContent=s.textContent; t2.appendChild(c); }); info.appendChild(t2); }
+        var hh=card.querySelector('h3'); if(hh){ var h3=document.createElement('h3'); h3.textContent=hh.textContent; info.appendChild(h3); $('pvTitle').textContent='รายละเอียดเกียรติบัตร'; }
+        [].forEach.call(card.querySelectorAll('p:not(.itemstat)'),function(pp){ var q=document.createElement('p'); q.textContent=pp.textContent; info.appendChild(q); });
+        var vk=a.getAttribute('data-track'),pv=document.createElement('p'),bb=document.createElement('b'); pv.className='pvv'; pv.textContent='กดดูแล้ว '; bb.textContent=D?fmt(num(D[vk])+1):'–'; pv.appendChild(bb); pv.appendChild(document.createTextNode(' ครั้ง')); if(D) info.appendChild(pv);
+      }
     } else {
+      box.className=''; $('pvInfo').hidden=true;
       var n=Number(a.getAttribute('data-pages'))||1,t=a.getAttribute('data-total'),base=a.getAttribute('data-preview');
       $('pvTitle').textContent='ตัวอย่าง: '+(a.getAttribute('data-label')||'เอกสาร');
       $('pvNote').hidden=false; $('pvNote').textContent='แสดงตัวอย่าง '+n+' หน้า'+(t?' จากทั้งหมด '+t+' หน้า':'')+' กรอกข้อมูลเพื่อดาวน์โหลดฉบับเต็ม';
