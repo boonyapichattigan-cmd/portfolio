@@ -577,6 +577,10 @@ nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
   body.js nav.open a{padding:12px 12px;font-size:16px;background:#333;text-align:center}
   body.js nav.open a.cur{background:var(--sun);color:#111}
 }
+.card.vside{display:grid;grid-template-columns:minmax(110px,34%) minmax(0,1fr);column-gap:18px;align-content:start}
+.card.vside>*{grid-column:2;min-width:0}
+.card.vside>img.vcover{grid-column:1;grid-row:1/span 6;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block;align-self:start}
+.card.vside>.itemstat{grid-column:1/-1}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -848,7 +852,8 @@ nav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;gap:4px 2px}
     <div class="grid">
       <div class="todo" data-item="art5"><b>ศ23101 ภาคเรียนที่ 1</b>แผนการจัดการเรียนรู้ ใบงาน สไลด์</div>
       <div class="todo" data-item="art6"><b>ศ23102 ศิลปะ 6 ภาคเรียนที่ 2</b>ประมวลรายวิชา หนังสือเรียน แผนการจัดการเรียนรู้ สไลด์</div>
-      <article class="card" data-item="short-bell">
+      <article class="card vside" data-item="short-bell">
+        <img class="vcover" src="img/short-bell.jpg" width="540" height="960" loading="lazy" alt="ภาพปกละครสั้น กระดิ่งหน้าประตูเมือง หญิงสาวยืนมองกระดิ่งสำริดที่แขวนหน้าประตูเมือง">
         <div class="tags"><span class="tag kind">วิดีโอสั้น</span><span class="tag">ประวัติศาสตร์สุโขทัย</span></div>
         <h3>กระดิ่งหน้าประตูเมืองสุโขทัย</h3>
         <p>ละครสั้นประวัติศาสตร์ เผยแพร่ทาง YouTube Shorts ช่อง "ห้องเก็บเรื่องเล่า"</p>
